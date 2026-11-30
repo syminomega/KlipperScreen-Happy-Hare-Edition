@@ -434,7 +434,7 @@ class Panel(ScreenPanel):
         self._update_active_side()
         script = f"MMU_CHANGE_TOOL TOOL={self.selected_tool} QUIET=1"
         logging.info(f"Switch Burner: {script}")
-        self._screen._ws.klippy.gcode_script(script)
+        self._screen._ws.api.gcode_script(script)
 
     def _reserved_action(self, widget, label):
         self._screen.show_popup_message(_("{name} is reserved for a future Switch Burner workflow").format(name=label), level=1)

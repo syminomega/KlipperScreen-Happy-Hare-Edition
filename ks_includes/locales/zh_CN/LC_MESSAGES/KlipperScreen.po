@@ -7,11 +7,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KlipperScreen\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-16 23:04+0800\n"
+"POT-Creation-Date: 2026-11-30 13:09+0000\n"
 "PO-Revision-Date: 2024-11-27 21:00+0000\n"
 "Last-Translator: Sun Zheng <123456789sunzheng@gmail.com>\n"
-"Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
-"projects/klipperscreen/klipperscreen/zh_Hans/>\n"
+"Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/projects/klipperscreen/klipperscreen/zh_Hans/>\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -64,8 +63,16 @@ msgstr "加速度："
 msgid "Accept"
 msgstr "确定"
 
+#, fuzzy
+msgid "Action bar Shortcut"
+msgstr "操作栏快捷方式"
+
 msgid "Add profile"
 msgstr "添加配置文件"
+
+#, fuzzy
+msgid "Advanced Move"
+msgstr "高级移动"
 
 msgid "All"
 msgstr "全部"
@@ -73,13 +80,13 @@ msgstr "全部"
 msgid "Apply"
 msgstr "应用"
 
-#, python-format
-msgid "Apply %s%.3f offset to Endstop?"
-msgstr "将 %s%.3f 偏移量应用于限位？"
+#, python-brace-format
+msgid "Apply {sign}{offset:.3f} offset to Endstop?"
+msgstr "将 {sign}{offset:.3f} 偏移量应用到限位开关吗？"
 
-#, python-format
-msgid "Apply %s%.3f offset to Probe?"
-msgstr "将 %s%.3f 偏移量应用于探针？"
+#, python-brace-format
+msgid "Apply {sign}{offset:.3f} offset to Probe?"
+msgstr "将 {sign}{offset:.3f} 偏移量应用到探测吗？"
 
 msgid "Archived"
 msgstr "已存档"
@@ -102,9 +109,13 @@ msgstr "您确定要关闭电机吗？"
 msgid "Are you sure you wish to reboot the system?"
 msgstr "您确定要重启系统吗？"
 
+msgid "Are you sure you wish to restart this print?"
+msgstr "确定要重启此打印吗？"
+
 msgid "Are you sure you wish to shutdown the system?"
 msgstr "您确定要关闭系统吗？"
 
+#, fuzzy
 msgid "Are you sure?"
 msgstr "确定吗？"
 
@@ -129,8 +140,8 @@ msgstr "暂停打印时自动打开挤出控制面板"
 msgid "Auto-scroll"
 msgstr "自动滚屏"
 
-msgid "Avail: "
-msgstr "可用: "
+msgid "Avail "
+msgstr "可用 "
 
 msgid "Available"
 msgstr "可用"
@@ -146,6 +157,9 @@ msgstr "两个都"
 
 msgid "Buffered"
 msgstr "缓冲"
+
+msgid "Byp"
+msgstr "旁路"
 
 msgid "Bypass"
 msgstr "旁路"
@@ -176,6 +190,10 @@ msgstr "已校准"
 msgid "Calibrating"
 msgstr "正在校准"
 
+#, fuzzy
+msgid "Calibration commands not available yet"
+msgstr "校准命令暂不可用"
+
 msgid "Camera"
 msgstr "摄像头"
 
@@ -194,9 +212,6 @@ msgstr "已取消"
 msgid "Cancelling"
 msgstr "正在取消"
 
-msgid "Cannot connect to Moonraker"
-msgstr "无法连接到Moonraker"
-
 msgid "Changes how the interface looks"
 msgstr "调整用户界面外观"
 
@@ -209,6 +224,9 @@ msgstr "群组"
 msgid "Check ADXL Wiring"
 msgstr "请检查加速度计的接线"
 
+msgid "Check All..."
+msgstr "检查全部..."
+
 msgid "Check Gate"
 msgstr "检查通道"
 
@@ -218,6 +236,9 @@ msgstr "检查通道 #{i}"
 
 msgid "Check Gate..."
 msgstr "检查通道..."
+
+msgid "Check Gates"
+msgstr "检查通道"
 
 msgid ""
 "Check filament availability in all MMU gates?\n"
@@ -237,23 +258,15 @@ msgstr "清除"
 msgid "Clog"
 msgstr "堵料"
 
-msgid "Clog (Auto)"
-msgstr "堵料（自动）"
-
-msgid "Clog (Man)"
-msgstr "堵料（手动）"
-
-msgid "Clog Off"
-msgstr "堵料检测关闭"
-
 msgid "Close"
 msgstr "关闭"
 
 msgid "Close messages after a timeout"
 msgstr "超时后自动关闭通知"
 
+#, fuzzy
 msgid "Comment"
-msgstr "备注"
+msgstr "注释"
 
 msgid "Complete"
 msgstr "完成"
@@ -283,6 +296,10 @@ msgstr "控制台"
 msgid "Cooldown"
 msgstr "冷却"
 
+#, fuzzy
+msgid "Cores"
+msgstr "核心"
+
 msgid "Couldn't add network"
 msgstr "无法添加网络"
 
@@ -295,8 +312,9 @@ msgstr "当前 MMU 状态："
 msgid "Current percentage and graph line"
 msgstr "当前百分比和走线"
 
+#, fuzzy
 msgid "DPMS has failed and has been disabled"
-msgstr "屏幕省电管理系统失败并已禁用"
+msgstr "DPMS 失败并已禁用"
 
 msgid "Date"
 msgstr "日期"
@@ -327,6 +345,10 @@ msgstr "已禁用"
 
 msgid "Disconnect"
 msgstr "断开"
+
+#, fuzzy
+msgid "Disk"
+msgstr "磁盘"
 
 msgid "Display Status"
 msgstr "显示状态"
@@ -371,14 +393,27 @@ msgstr "紧急停止"
 msgid "Empty"
 msgstr "空"
 
+#, fuzzy
+msgid "Empty weight"
+msgstr "空线轴重量"
+
 msgid "Enable E.Spool"
 msgstr "启用 E.Spool"
 
 msgid "Enable screen power management"
 msgstr "启用屏幕电源管理"
 
-msgid "EndlessSpool - Editing"
-msgstr "EndlessSpool - 编辑"
+msgid "Encoder (Auto)"
+msgstr "编码器（自动）"
+
+msgid "Encoder (Manual)"
+msgstr "编码器（手动）"
+
+msgid "Encoder (Off)"
+msgstr "编码器关闭"
+
+msgid "EndlessSpool Enabled"
+msgstr "EndlessSpool 已启用"
 
 msgid "Error"
 msgstr "错误"
@@ -386,14 +421,18 @@ msgstr "错误"
 msgid "Error clearing active spool"
 msgstr "退出当前耗材时出错"
 
-msgid "Error getting active spool"
-msgstr "加载当前耗材时出错"
-
 msgid "Error setting active spool"
 msgstr "激活当前耗材时出错"
 
+msgid "Error trying to fetch spoolman spools"
+msgstr ""
+
 msgid "Error trying to fetch spools"
 msgstr "尝试获取耗材时出错"
+
+#, fuzzy
+msgid "Error updating filament weight"
+msgstr "更新线材重量时出错"
 
 msgid "Error: Couldn't get a position to probe"
 msgstr "错误: 无法获取用来探测的位置"
@@ -452,6 +491,10 @@ msgstr "使用耗材总数："
 msgid "Filament used:"
 msgstr "使用耗材："
 
+#, fuzzy
+msgid "Filament weight updated"
+msgstr "线材重量已更新"
+
 msgid "Filament:"
 msgstr "耗材："
 
@@ -469,8 +512,8 @@ msgid "Filament: {filament}"
 msgstr "耗材：{filament}"
 
 #, python-brace-format
-msgid "Filament: {position}mm"
-msgstr "耗材：{position}mm"
+msgid "Filament: {position}"
+msgstr "耗材：{position}"
 
 msgid "Filaments..."
 msgstr "耗材..."
@@ -528,14 +571,22 @@ msgid "Gate #{gate}"
 msgstr "通道 #{gate}"
 
 #, python-brace-format
+msgid "Gate #{gate}: {status}"
+msgstr "通道 #{gate}：{status}"
+
+#, python-brace-format
+msgid "Gate {gate}"
+msgstr "通道 {gate}"
+
+#, python-brace-format
 msgid "Gate: {gate}"
 msgstr "通道：{gate}"
 
 msgid "Gates"
 msgstr "通道"
 
-msgid "Gates: "
-msgstr "通道: "
+msgid "Gates "
+msgstr "通道 "
 
 msgid "Gcodes"
 msgstr "g代码"
@@ -551,6 +602,10 @@ msgstr "夹持"
 
 msgid "Height:"
 msgstr "高度："
+
+#, fuzzy
+msgid "Helps to prevent unwanted touchs during screen wake up"
+msgstr "有助于防止屏幕唤醒时的误触"
 
 msgid "Hide"
 msgstr "隐藏"
@@ -582,9 +637,17 @@ msgstr "主机"
 msgid "Hostname"
 msgstr "主机名"
 
+msgid "I'll bet this will work out for you :-)"
+msgstr ""
+
 msgid "ID"
 msgstr "ID"
 
+#, python-brace-format
+msgid "ID #{spool_id}"
+msgstr "ID #{spool_id}"
+
+#, fuzzy
 msgid "IP Address"
 msgstr "IP 地址"
 
@@ -593,6 +656,18 @@ msgstr "外观"
 
 msgid "Idle"
 msgstr "空闲"
+
+#, fuzzy
+msgid "Initial weight"
+msgstr "初始重量"
+
+#, fuzzy
+msgid "Initializing Klipper Connection"
+msgstr "正在初始化 Klipper 连接"
+
+#, fuzzy
+msgid "Initializing KlipperScreen"
+msgstr "正在初始化 KlipperScreen"
 
 msgid "Initializing printer..."
 msgstr "正在初始化打印机..."
@@ -612,11 +687,23 @@ msgstr "接口"
 msgid "Invalid"
 msgstr "无效"
 
+#, fuzzy
+msgid "Invalid Number"
+msgstr "无效数字"
+
 msgid "Invalid password"
 msgstr "密码无效"
 
+#, fuzzy
+msgid "Invalid position"
+msgstr "位置无效"
+
 msgid "Invalid temperature"
 msgstr "无效的温度"
+
+#, fuzzy
+msgid "Invalid weight"
+msgstr "无效重量"
 
 msgid "Inversely affects the icon size"
 msgstr "与预览图大小成反比"
@@ -654,6 +741,10 @@ msgstr "Klipper已关闭"
 msgid "Klipper is attempting to start"
 msgstr "Klipper正在启动"
 
+#, fuzzy
+msgid "Klipper not responding after multiple attempts"
+msgstr "多次尝试后 Klipper 无响应"
+
 msgid "Klipper will reboot"
 msgstr "Klipper将重新启动"
 
@@ -663,9 +754,9 @@ msgstr "LED 耗材颜色"
 msgid "LED Gate Status"
 msgstr "LED 通道状态"
 
-msgid ""
-"LOAD_FILAMENT/UNLOAD_FILAMENT are hidden and should be used from extrude"
-msgstr "加载耗材/卸载耗材 已被隐藏，请前往在挤出控制界面"
+#, fuzzy
+msgid "LEDs"
+msgstr "LEDs"
 
 msgid "Language"
 msgstr "界面语言"
@@ -682,12 +773,6 @@ msgstr "上次错误"
 #, python-brace-format
 msgid "Last Toolchange: {last_toolchange}"
 msgstr "上次换料：{last_toolchange}"
-
-msgid "Last Used"
-msgstr "上次使用"
-
-msgid "Last used"
-msgstr "上次使用"
 
 msgid "Layer Height"
 msgstr "层高"
@@ -729,17 +814,18 @@ msgstr "正在载入"
 msgid "Loading..."
 msgstr "加载中..."
 
+#, fuzzy
+msgid "Location"
+msgstr "位置"
+
 msgid "Lock"
 msgstr "锁定"
-
-msgid "Lost Connection to Moonraker"
-msgstr "与 Moonraker 失去连接"
 
 msgid "Lower Nozzle"
 msgstr "降低喷嘴"
 
 msgid "MMU"
-msgstr "MMU"
+msgstr ""
 
 msgid "MMU Pause"
 msgstr "MMU 暂停"
@@ -765,11 +851,11 @@ msgstr "MMU 在通道中显示颜色"
 msgid "MMU show colored filament"
 msgstr "MMU 显示彩色耗材"
 
-msgid "MMU use SpoolMan for filaments"
-msgstr "MMU 使用 SpoolMan 管理耗材"
+msgid "MMU show graphical spool tray"
+msgstr ""
 
-msgid "Macro shortcut on sidebar"
-msgstr "在侧边栏中显示宏按钮"
+msgid "MMU use Spoolman for filament info"
+msgstr "MMU 使用 SpoolMan 管理耗材"
 
 msgid "Macros"
 msgstr "宏"
@@ -807,6 +893,14 @@ msgstr "测量X轴"
 msgid "Measure Y"
 msgstr "测量Y轴"
 
+#, fuzzy
+msgid "Measured weight"
+msgstr "实测重量"
+
+#, fuzzy
+msgid "Measured weight is below empty spool weight"
+msgstr "实测重量低于空线轴重量"
+
 msgid "Medium"
 msgstr "中"
 
@@ -825,10 +919,17 @@ msgstr "最小："
 msgid "Modified"
 msgstr "已修改"
 
+#, fuzzy
+msgid "Moonraker Connected"
+msgstr "已连接 Moonraker"
+
 msgid "Moonraker: connected"
 msgstr "Moonraker: 已连接"
 
 msgid "More"
+msgstr "更多设置"
+
+msgid "More Settings"
 msgstr "更多设置"
 
 msgid "More..."
@@ -864,8 +965,15 @@ msgstr "从不"
 msgid "New"
 msgstr "新的值"
 
-msgid "No eligible macros:"
-msgstr "没有可用宏："
+#, fuzzy
+msgid "No"
+msgstr "否"
+
+msgid "No MMU data"
+msgstr "没有 MMU 数据"
+
+msgid "No MMU tool data available"
+msgstr "没有可用的 MMU 工具数据"
 
 msgid "No info available"
 msgstr "无可用信息"
@@ -873,8 +981,19 @@ msgstr "无可用信息"
 msgid "No mesh has been loaded"
 msgstr "未加载网床"
 
-msgid "No wireless interface has been found"
-msgstr "未找到无线接口"
+#, fuzzy
+msgid "No network devices available"
+msgstr "无可用网络设备"
+
+#, fuzzy
+msgid "No network devices have been found"
+msgstr "未发现网络设备"
+
+msgid "No spool ID"
+msgstr "无料盘 ID"
+
+msgid "No spool selected"
+msgstr "未选择线轴"
 
 msgid "Not all screens support this"
 msgstr "不一定所有屏幕都支持这项功能"
@@ -894,6 +1013,9 @@ msgstr "通知"
 msgid "Nozzle diameter"
 msgstr "喷嘴直径"
 
+msgid "Offset Calibrate"
+msgstr "偏移校准"
+
 msgid "Only for the move panel"
 msgstr "仅适用于移动面板"
 
@@ -901,18 +1023,11 @@ msgstr "仅适用于移动面板"
 msgid "Outdated by %d"
 msgstr "已落后 %d"
 
-msgid "Package will be updated"
-msgid_plural "Packages will be updated"
-msgstr[0] "软件包将被更新"
-
 msgid "Part Fan"
 msgstr "模型风扇"
 
 msgid "Password"
 msgstr "密码"
-
-msgid "Password saved"
-msgstr "密码已保存"
 
 msgid "Pause"
 msgstr "暂停"
@@ -941,6 +1056,9 @@ msgstr "电源"
 msgid "Power On Printer"
 msgstr "打印机通电"
 
+msgid "Preload"
+msgstr "预载"
+
 #, python-brace-format
 msgid "Preload Gate #{i}"
 msgstr "预载通道 #{i}"
@@ -956,6 +1074,10 @@ msgstr "压力提前："
 
 msgid "Pressure advance"
 msgstr "压力提前"
+
+#, fuzzy
+msgid "Price"
+msgstr "价格"
 
 msgid "Print"
 msgstr "打印"
@@ -990,6 +1112,10 @@ msgstr "寻求帮助的时候请提供KlipperScreen.log。\n"
 msgid "Quad Gantry Level"
 msgstr "龙门架调平"
 
+#, fuzzy
+msgid "Query Endstops"
+msgstr "查询限位开关"
+
 msgid "Raise Nozzle"
 msgstr "升高喷嘴"
 
@@ -1014,9 +1140,11 @@ msgstr "检查更新"
 msgid "Release"
 msgstr "释放"
 
+#, fuzzy
 msgid "Remaining length"
 msgstr "剩余长度"
 
+#, fuzzy
 msgid "Remaining weight"
 msgstr "剩余重量"
 
@@ -1040,6 +1168,13 @@ msgstr "将状态重置为："
 
 msgid "Restart"
 msgstr "重启"
+
+msgid "Restart Print"
+msgstr "重启打印"
+
+#, fuzzy
+msgid "Restore"
+msgstr "恢复"
 
 msgid "Resume"
 msgstr "继续"
@@ -1090,14 +1225,21 @@ msgstr "屏幕省电管理系统"
 msgid "Screen Power Off Time"
 msgstr "自动息屏"
 
+#, fuzzy
+msgid "Screen wake delay"
+msgstr "屏幕唤醒延迟"
+
 msgid "Screws Adjust"
 msgstr "螺丝调整"
 
 msgid "Screws not used:"
 msgstr "未使用调平螺丝:"
 
-msgid "Selct: "
-msgstr "选择: "
+msgid "Selct "
+msgstr "选择 "
+
+msgid "Select"
+msgstr "选择"
 
 msgid "Select Bypass"
 msgstr "选择旁路"
@@ -1116,20 +1258,11 @@ msgstr "选择工具 T{i}"
 msgid "Send"
 msgstr "发送"
 
-msgid "Servo DOWN"
-msgstr "舵机下位"
-
 msgid "Servo Down"
 msgstr "舵机下位"
 
-msgid "Servo MOVE"
-msgstr "舵机移动位"
-
 msgid "Servo Move"
 msgstr "舵机移动位"
-
-msgid "Servo UP"
-msgstr "舵机上位"
 
 msgid "Servo Up"
 msgstr "舵机上位"
@@ -1188,11 +1321,19 @@ msgstr "速度 -"
 msgid "Speed:"
 msgstr "速度："
 
+#, python-brace-format
+msgid "Speed: {speed}%"
+msgstr "速度：{speed}%"
+
+#, fuzzy
+msgid "Spool editor"
+msgstr "线轴编辑器"
+
 msgid "SpoolID:"
 msgstr "料盘ID："
 
 msgid "Spoolman..."
-msgstr "Spoolman..."
+msgstr ""
 
 msgid "Square Corner Velocity"
 msgstr "直角拐弯速度"
@@ -1233,6 +1374,9 @@ msgstr "关闭系统"
 msgid "System:"
 msgstr "系统："
 
+msgid "Tangle"
+msgstr "缠料"
+
 msgid "Temp (°C)"
 msgstr "温度 （°C）"
 
@@ -1269,8 +1413,7 @@ msgstr ""
 msgid ""
 "This will reset persisted MMU state to defaults including TTG map,\n"
 "\n"
-"EndlessSpool groups, Gate map (material and type) and current selector "
-"position\n"
+"EndlessSpool groups, Gate map (material and type) and current selector position\n"
 "\n"
 "Sure you want to continue?"
 msgstr ""
@@ -1330,18 +1473,18 @@ msgstr "打印中自动息屏的时间"
 msgid "Tool: {tool}"
 msgstr "工具：{tool}"
 
+msgid "Tools "
+msgstr "工具 "
+
 msgid "Tools..."
 msgstr "工具..."
-
-msgid "Tools: "
-msgstr "工具: "
 
 msgid "Total:"
 msgstr "合计："
 
 #, python-brace-format
 msgid "T{i}"
-msgstr "T{i}"
+msgstr ""
 
 #, python-brace-format
 msgid "T{tool} on Gate #{gate} with filament {filament}"
@@ -1356,11 +1499,20 @@ msgstr "未知加热器"
 msgid "Unknown security type"
 msgstr "未知的安全类型"
 
+msgid "Unknown vendor"
+msgstr "未知供应商"
+
 msgid "Unload"
 msgstr "卸载耗材"
 
 msgid "Unload Ext"
 msgstr "卸载挤出机"
+
+msgid "Unload Left"
+msgstr "卸载左侧"
+
+msgid "Unload Right"
+msgstr "卸载右侧"
 
 msgid "Unloaded"
 msgstr "已卸载"
@@ -1392,11 +1544,31 @@ msgstr "更新"
 msgid "Updating"
 msgstr "正在更新"
 
+#, fuzzy
+msgid "Used"
+msgstr "已使用"
+
 msgid "Useful for un-responsive touchscreens"
 msgstr "帮助控制触摸响应不良的屏幕"
 
 msgid "User"
 msgstr "用户"
+
+#, fuzzy
+msgid "Value must be positive"
+msgstr "值必须为正数"
+
+#, fuzzy
+msgid "Vendor"
+msgstr "供应商"
+
+#, fuzzy
+msgid "Waiting connection closure"
+msgstr "等待连接关闭"
+
+#, fuzzy
+msgid "Waiting for Moonraker connection to close"
+msgstr "等待 Moonraker 连接关闭"
 
 msgid "WebRTC is not supported by the backend trying Stream"
 msgstr "不支持传送WebRTC至后台"
@@ -1409,6 +1581,10 @@ msgstr "XY轴移动速度（mm/s）"
 
 msgid "XY Speed (mm/s)"
 msgstr "XY轴速度（mm/s）"
+
+#, fuzzy
+msgid "Yes"
+msgstr "是"
 
 msgid "You are probably trying to connect to an incompatible"
 msgstr "你可能正在尝试连接到不兼容的"
@@ -1428,33 +1604,11 @@ msgstr "Z轴倾斜校准"
 msgid "Z offset:"
 msgstr "Z轴偏移："
 
-msgid "commit"
-msgid_plural "commits"
-msgstr[0] "更改"
-
-msgid "day"
-msgid_plural "days"
-msgstr[0] "天"
-
 msgid "g"
 msgstr "克"
 
-msgid "hour"
-msgid_plural "hours"
-msgstr[0] "小时"
-
 msgid "is up-to-date, re-run Happy-Hare/install.sh on the"
 msgstr "已是最新版本，请在打印机上重新运行 Happy-Hare/install.sh，"
-
-msgid "macros that use 'rename_existing' are hidden"
-msgstr "使用\"rename_existing\"的宏将被隐藏"
-
-msgid "macros with a name starting with '_' are hidden"
-msgstr "名称以\"_\"开头的宏将被隐藏"
-
-msgid "minute"
-msgid_plural "minutes"
-msgstr[0] "分钟"
 
 msgid "mm"
 msgstr "mm"
@@ -1477,10 +1631,6 @@ msgstr "然后确保重启 Klipper。"
 msgid "s"
 msgstr "秒"
 
-msgid "second"
-msgid_plural "seconds"
-msgstr[0] "秒"
-
 msgid "user def"
 msgstr "用户定义"
 
@@ -1488,201 +1638,37 @@ msgid "version of Happy Hare on your printer. Ensure Happy Hare"
 msgstr "打印机上的 Happy Hare 版本。请确保 Happy Hare"
 
 #, python-brace-format
-msgid "{action}: {position}mm"
-msgstr "{action}：{position}mm"
+msgid "{action}: {position}"
+msgstr "{action}：{position}"
 
-#~ msgid "Max:"
-#~ msgstr "最大："
+#, python-brace-format
+msgid "{axis} axis not homed"
+msgstr ""
 
-#~ msgid "Hide temp."
-#~ msgstr "隐藏温度"
+#, python-brace-format
+msgid "{name} is reserved for a future Switch Burner workflow"
+msgstr "{name} 预留给以后的 Switch Burner 流程"
 
-#~ msgid "PSK for"
-#~ msgstr "PSK"
+msgid "Package will be updated"
+msgid_plural "Packages will be updated"
+msgstr[0] "软件包将被更新"
 
-#~ msgid "Do you want to let KlipperScreen try to solve the issue?"
-#~ msgstr "你想让KlipperScreen尝试解决这个问题吗？"
+msgid "commit"
+msgid_plural "commits"
+msgstr[0] "更改"
 
-#~ msgid "Insufficient priviledges detected"
-#~ msgstr "检测到权限不足"
+msgid "day"
+msgid_plural "days"
+msgstr[0] "天"
 
-#~ msgid "Mesh calibrate"
-#~ msgstr "床网校准"
+msgid "hour"
+msgid_plural "hours"
+msgstr[0] "小时"
 
-#~ msgid "Ended official support in June 2023"
-#~ msgstr "2023年6月结束官方支持"
+msgid "minute"
+msgid_plural "minutes"
+msgstr[0] "分钟"
 
-#~ msgid "Hidden"
-#~ msgstr "隐藏的"
-
-#~ msgid "KlipperScreen will drop support in June 2024"
-#~ msgstr "KlipperScreen将于2024 年6月停止适配"
-
-#~ msgid "Print Time"
-#~ msgstr "打印用时"
-
-#~ msgid "Warning"
-#~ msgstr "警告"
-
-#~ msgid "dBm"
-#~ msgstr "dBm"
-
-#~ msgid "Deselect"
-#~ msgstr "取消选择"
-
-#~ msgid "Bed screw configuration:"
-#~ msgstr "热床螺丝配置："
-
-#~ msgid ""
-#~ "Not supported for auto-detection, it needs to be configured in "
-#~ "klipperscreen.conf"
-#~ msgstr "不支持自动检测，需要在klpperscreen.conf中进行配置"
-
-#~ msgid "Unknown screw position"
-#~ msgstr "未知螺丝位置"
-
-#~ msgid "Max Acceleration to Deceleration"
-#~ msgstr "最大加速至减速"
-
-#~ msgid "Continue"
-#~ msgstr "继续"
-
-#~ msgid "Fullscreen"
-#~ msgstr "全屏"
-
-#~ msgid "Actions"
-#~ msgstr "控制"
-
-#~ msgid "Configuration"
-#~ msgstr "设置"
-
-#~ msgid "Homing"
-#~ msgstr "归零"
-
-#~ msgid "Slicer Time correction (%)"
-#~ msgstr "切片软件时间校正(%)"
-
-#~ msgid "Calibrated, save configuration to make it permanent"
-#~ msgstr "已校准，保存配置后生效"
-
-#~ msgid "Increase"
-#~ msgstr "增加"
-
-#, python-format
-#~ msgid "Sending Power ON signal to: %s"
-#~ msgstr "打开: %s"
-
-#~ msgid "Sort:"
-#~ msgstr "排序:"
-
-#~ msgid "Calibrating..."
-#~ msgstr "校准中..."
-
-#, python-format
-#~ msgid "Retry #%s"
-#~ msgstr "重试 #%s"
-
-#~ msgid "Add Printer"
-#~ msgstr "添加打印机"
-
-#~ msgid "Initializing"
-#~ msgstr "初始化"
-
-#~ msgid "Off"
-#~ msgstr "关闭"
-
-#~ msgid "View Mesh"
-#~ msgstr "查看热床网格"
-
-#~ msgid "Sort by: "
-#~ msgstr "排序: "
-
-#~ msgid "Bltouch found applied offset"
-#~ msgstr "Bltouch 发现应用的偏移量"
-
-#~ msgid ""
-#~ "Check /tmp/KlipperScreen.log for more information.\n"
-#~ "Please submit an issue on GitHub for help."
-#~ msgstr ""
-#~ "检查/tmp/KlipperScreen.log以获取更多信息。\n"
-#~ "请在GitHub上提交问题以寻求帮助。"
-
-#~ msgid "Probe found applied offset"
-#~ msgstr "找到探头偏移"
-
-#~ msgid "Z Position"
-#~ msgstr "Z 位置"
-
-#~ msgid "IPv4"
-#~ msgstr "IPv4 地址"
-
-#~ msgid "IPv6"
-#~ msgstr "IPv6 地址"
-
-#~ msgid "Klipper Version"
-#~ msgstr "Klipper 版本"
-
-#~ msgid ""
-#~ "Klipper has encountered an error with the micro-controller.\n"
-#~ "Please recompile and flash."
-#~ msgstr ""
-#~ "Klipper与MCU通讯错误。\n"
-#~ "请为主板重新烧录固件。"
-
-#~ msgid ""
-#~ "Klipper has encountered an error.\n"
-#~ "Issue a FIRMWARE_RESTART to attempt fixing the issue."
-#~ msgstr ""
-#~ "Klipper 遇到错误。\n"
-#~ "使用”FIRMWARE_RESTART“命令尝试解决此问题。"
-
-#~ msgid "KlipperScreen Version"
-#~ msgstr "KlipperScreen 版本"
-
-#~ msgid "Show Only Heaters in Temp."
-#~ msgstr "仅显示使用中的加热器."
-
-#~ msgid "Temp"
-#~ msgstr "温度"
-
-#~ msgid "Number Pad"
-#~ msgstr "数字键盘"
-
-#~ msgid "Preheat"
-#~ msgstr "预热"
-
-#~ msgid "Screen will show in less than one second"
-#~ msgstr "屏幕将在1秒内显示"
-
-#~ msgid "Medium (default)"
-#~ msgstr "中 (默认)"
-
-#~ msgid "File Estimation (default)"
-#~ msgstr "文件 (默认)"
-
-#~ msgid "Fan Off"
-#~ msgstr "关闭风扇"
-
-#~ msgid "Fan On"
-#~ msgstr "打开风扇"
-
-#~ msgid "Fast"
-#~ msgstr "加速"
-
-#~ msgid "Slow"
-#~ msgstr "减速"
-
-#~ msgid "?"
-#~ msgstr "?"
-
-#~ msgid "Cancel Change"
-#~ msgstr "取消更改"
-
-#~ msgid "Control"
-#~ msgstr "控制"
-
-#~ msgid "Load Average"
-#~ msgstr "平均负载"
-
-#~ msgid "Screen Blanking Time"
-#~ msgstr "关闭屏幕时间"
+msgid "second"
+msgid_plural "seconds"
+msgstr[0] "秒"

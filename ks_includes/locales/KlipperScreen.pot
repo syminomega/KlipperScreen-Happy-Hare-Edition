@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-16 23:04+0800\n"
+"POT-Creation-Date: 2026-11-30 13:09+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -57,7 +57,13 @@ msgstr ""
 msgid "Accept"
 msgstr ""
 
+msgid "Action bar Shortcut"
+msgstr ""
+
 msgid "Add profile"
+msgstr ""
+
+msgid "Advanced Move"
 msgstr ""
 
 msgid "All"
@@ -66,12 +72,12 @@ msgstr ""
 msgid "Apply"
 msgstr ""
 
-#, python-format
-msgid "Apply %s%.3f offset to Endstop?"
+#, python-brace-format
+msgid "Apply {sign}{offset:.3f} offset to Endstop?"
 msgstr ""
 
-#, python-format
-msgid "Apply %s%.3f offset to Probe?"
+#, python-brace-format
+msgid "Apply {sign}{offset:.3f} offset to Probe?"
 msgstr ""
 
 msgid "Archived"
@@ -93,6 +99,9 @@ msgid "Are you sure you wish to disable motors?"
 msgstr ""
 
 msgid "Are you sure you wish to reboot the system?"
+msgstr ""
+
+msgid "Are you sure you wish to restart this print?"
 msgstr ""
 
 msgid "Are you sure you wish to shutdown the system?"
@@ -122,7 +131,7 @@ msgstr ""
 msgid "Auto-scroll"
 msgstr ""
 
-msgid "Avail: "
+msgid "Avail "
 msgstr ""
 
 msgid "Available"
@@ -138,6 +147,9 @@ msgid "Both"
 msgstr ""
 
 msgid "Buffered"
+msgstr ""
+
+msgid "Byp"
 msgstr ""
 
 msgid "Bypass"
@@ -169,6 +181,9 @@ msgstr ""
 msgid "Calibrating"
 msgstr ""
 
+msgid "Calibration commands not available yet"
+msgstr ""
+
 msgid "Camera"
 msgstr ""
 
@@ -187,9 +202,6 @@ msgstr ""
 msgid "Cancelling"
 msgstr ""
 
-msgid "Cannot connect to Moonraker"
-msgstr ""
-
 msgid "Changes how the interface looks"
 msgstr ""
 
@@ -202,6 +214,9 @@ msgstr ""
 msgid "Check ADXL Wiring"
 msgstr ""
 
+msgid "Check All..."
+msgstr ""
+
 msgid "Check Gate"
 msgstr ""
 
@@ -210,6 +225,9 @@ msgid "Check Gate #{i}"
 msgstr ""
 
 msgid "Check Gate..."
+msgstr ""
+
+msgid "Check Gates"
 msgstr ""
 
 msgid ""
@@ -225,15 +243,6 @@ msgid "Clear"
 msgstr ""
 
 msgid "Clog"
-msgstr ""
-
-msgid "Clog (Auto)"
-msgstr ""
-
-msgid "Clog (Man)"
-msgstr ""
-
-msgid "Clog Off"
 msgstr ""
 
 msgid "Close"
@@ -271,6 +280,9 @@ msgid "Console"
 msgstr ""
 
 msgid "Cooldown"
+msgstr ""
+
+msgid "Cores"
 msgstr ""
 
 msgid "Couldn't add network"
@@ -318,6 +330,9 @@ msgstr ""
 msgid "Disconnect"
 msgstr ""
 
+msgid "Disk"
+msgstr ""
+
 msgid "Display Status"
 msgstr ""
 
@@ -361,13 +376,25 @@ msgstr ""
 msgid "Empty"
 msgstr ""
 
+msgid "Empty weight"
+msgstr ""
+
 msgid "Enable E.Spool"
 msgstr ""
 
 msgid "Enable screen power management"
 msgstr ""
 
-msgid "EndlessSpool - Editing"
+msgid "Encoder (Auto)"
+msgstr ""
+
+msgid "Encoder (Manual)"
+msgstr ""
+
+msgid "Encoder (Off)"
+msgstr ""
+
+msgid "EndlessSpool Enabled"
 msgstr ""
 
 msgid "Error"
@@ -376,13 +403,16 @@ msgstr ""
 msgid "Error clearing active spool"
 msgstr ""
 
-msgid "Error getting active spool"
-msgstr ""
-
 msgid "Error setting active spool"
 msgstr ""
 
+msgid "Error trying to fetch spoolman spools"
+msgstr ""
+
 msgid "Error trying to fetch spools"
+msgstr ""
+
+msgid "Error updating filament weight"
 msgstr ""
 
 msgid "Error: Couldn't get a position to probe"
@@ -442,6 +472,9 @@ msgstr ""
 msgid "Filament used:"
 msgstr ""
 
+msgid "Filament weight updated"
+msgstr ""
+
 msgid "Filament:"
 msgstr ""
 
@@ -459,7 +492,7 @@ msgid "Filament: {filament}"
 msgstr ""
 
 #, python-brace-format
-msgid "Filament: {position}mm"
+msgid "Filament: {position}"
 msgstr ""
 
 msgid "Filaments..."
@@ -518,13 +551,21 @@ msgid "Gate #{gate}"
 msgstr ""
 
 #, python-brace-format
+msgid "Gate #{gate}: {status}"
+msgstr ""
+
+#, python-brace-format
+msgid "Gate {gate}"
+msgstr ""
+
+#, python-brace-format
 msgid "Gate: {gate}"
 msgstr ""
 
 msgid "Gates"
 msgstr ""
 
-msgid "Gates: "
+msgid "Gates "
 msgstr ""
 
 msgid "Gcodes"
@@ -540,6 +581,9 @@ msgid "Grip"
 msgstr ""
 
 msgid "Height:"
+msgstr ""
+
+msgid "Helps to prevent unwanted touchs during screen wake up"
 msgstr ""
 
 msgid "Hide"
@@ -572,7 +616,14 @@ msgstr ""
 msgid "Hostname"
 msgstr ""
 
+msgid "I'll bet this will work out for you :-)"
+msgstr ""
+
 msgid "ID"
+msgstr ""
+
+#, python-brace-format
+msgid "ID #{spool_id}"
 msgstr ""
 
 msgid "IP Address"
@@ -582,6 +633,15 @@ msgid "Icon Theme"
 msgstr ""
 
 msgid "Idle"
+msgstr ""
+
+msgid "Initial weight"
+msgstr ""
+
+msgid "Initializing Klipper Connection"
+msgstr ""
+
+msgid "Initializing KlipperScreen"
 msgstr ""
 
 msgid "Initializing printer..."
@@ -602,10 +662,19 @@ msgstr ""
 msgid "Invalid"
 msgstr ""
 
+msgid "Invalid Number"
+msgstr ""
+
 msgid "Invalid password"
 msgstr ""
 
+msgid "Invalid position"
+msgstr ""
+
 msgid "Invalid temperature"
+msgstr ""
+
+msgid "Invalid weight"
 msgstr ""
 
 msgid "Inversely affects the icon size"
@@ -644,6 +713,9 @@ msgstr ""
 msgid "Klipper is attempting to start"
 msgstr ""
 
+msgid "Klipper not responding after multiple attempts"
+msgstr ""
+
 msgid "Klipper will reboot"
 msgstr ""
 
@@ -653,8 +725,7 @@ msgstr ""
 msgid "LED Gate Status"
 msgstr ""
 
-msgid ""
-"LOAD_FILAMENT/UNLOAD_FILAMENT are hidden and should be used from extrude"
+msgid "LEDs"
 msgstr ""
 
 msgid "Language"
@@ -671,12 +742,6 @@ msgstr ""
 
 #, python-brace-format
 msgid "Last Toolchange: {last_toolchange}"
-msgstr ""
-
-msgid "Last Used"
-msgstr ""
-
-msgid "Last used"
 msgstr ""
 
 msgid "Layer Height"
@@ -719,10 +784,10 @@ msgstr ""
 msgid "Loading..."
 msgstr ""
 
-msgid "Lock"
+msgid "Location"
 msgstr ""
 
-msgid "Lost Connection to Moonraker"
+msgid "Lock"
 msgstr ""
 
 msgid "Lower Nozzle"
@@ -755,10 +820,10 @@ msgstr ""
 msgid "MMU show colored filament"
 msgstr ""
 
-msgid "MMU use SpoolMan for filaments"
+msgid "MMU show graphical spool tray"
 msgstr ""
 
-msgid "Macro shortcut on sidebar"
+msgid "MMU use Spoolman for filament info"
 msgstr ""
 
 msgid "Macros"
@@ -797,6 +862,12 @@ msgstr ""
 msgid "Measure Y"
 msgstr ""
 
+msgid "Measured weight"
+msgstr ""
+
+msgid "Measured weight is below empty spool weight"
+msgstr ""
+
 msgid "Medium"
 msgstr ""
 
@@ -815,10 +886,16 @@ msgstr ""
 msgid "Modified"
 msgstr ""
 
+msgid "Moonraker Connected"
+msgstr ""
+
 msgid "Moonraker: connected"
 msgstr ""
 
 msgid "More"
+msgstr ""
+
+msgid "More Settings"
 msgstr ""
 
 msgid "More..."
@@ -854,7 +931,13 @@ msgstr ""
 msgid "New"
 msgstr ""
 
-msgid "No eligible macros:"
+msgid "No"
+msgstr ""
+
+msgid "No MMU data"
+msgstr ""
+
+msgid "No MMU tool data available"
 msgstr ""
 
 msgid "No info available"
@@ -863,7 +946,16 @@ msgstr ""
 msgid "No mesh has been loaded"
 msgstr ""
 
-msgid "No wireless interface has been found"
+msgid "No network devices available"
+msgstr ""
+
+msgid "No network devices have been found"
+msgstr ""
+
+msgid "No spool ID"
+msgstr ""
+
+msgid "No spool selected"
 msgstr ""
 
 msgid "Not all screens support this"
@@ -884,6 +976,9 @@ msgstr ""
 msgid "Nozzle diameter"
 msgstr ""
 
+msgid "Offset Calibrate"
+msgstr ""
+
 msgid "Only for the move panel"
 msgstr ""
 
@@ -891,18 +986,10 @@ msgstr ""
 msgid "Outdated by %d"
 msgstr ""
 
-msgid "Package will be updated"
-msgid_plural "Packages will be updated"
-msgstr[0] ""
-msgstr[1] ""
-
 msgid "Part Fan"
 msgstr ""
 
 msgid "Password"
-msgstr ""
-
-msgid "Password saved"
 msgstr ""
 
 msgid "Pause"
@@ -932,6 +1019,9 @@ msgstr ""
 msgid "Power On Printer"
 msgstr ""
 
+msgid "Preload"
+msgstr ""
+
 #, python-brace-format
 msgid "Preload Gate #{i}"
 msgstr ""
@@ -946,6 +1036,9 @@ msgid "Pressure Advance:"
 msgstr ""
 
 msgid "Pressure advance"
+msgstr ""
+
+msgid "Price"
 msgstr ""
 
 msgid "Print"
@@ -979,6 +1072,9 @@ msgid "Provide KlipperScreen.log when asking for help.\n"
 msgstr ""
 
 msgid "Quad Gantry Level"
+msgstr ""
+
+msgid "Query Endstops"
 msgstr ""
 
 msgid "Raise Nozzle"
@@ -1032,6 +1128,12 @@ msgstr ""
 msgid "Restart"
 msgstr ""
 
+msgid "Restart Print"
+msgstr ""
+
+msgid "Restore"
+msgstr ""
+
 msgid "Resume"
 msgstr ""
 
@@ -1081,13 +1183,19 @@ msgstr ""
 msgid "Screen Power Off Time"
 msgstr ""
 
+msgid "Screen wake delay"
+msgstr ""
+
 msgid "Screws Adjust"
 msgstr ""
 
 msgid "Screws not used:"
 msgstr ""
 
-msgid "Selct: "
+msgid "Selct "
+msgstr ""
+
+msgid "Select"
 msgstr ""
 
 msgid "Select Bypass"
@@ -1107,19 +1215,10 @@ msgstr ""
 msgid "Send"
 msgstr ""
 
-msgid "Servo DOWN"
-msgstr ""
-
 msgid "Servo Down"
 msgstr ""
 
-msgid "Servo MOVE"
-msgstr ""
-
 msgid "Servo Move"
-msgstr ""
-
-msgid "Servo UP"
 msgstr ""
 
 msgid "Servo Up"
@@ -1179,6 +1278,13 @@ msgstr ""
 msgid "Speed:"
 msgstr ""
 
+#, python-brace-format
+msgid "Speed: {speed}%"
+msgstr ""
+
+msgid "Spool editor"
+msgstr ""
+
 msgid "SpoolID:"
 msgstr ""
 
@@ -1224,6 +1330,9 @@ msgstr ""
 msgid "System:"
 msgstr ""
 
+msgid "Tangle"
+msgstr ""
+
 msgid "Temp (°C)"
 msgstr ""
 
@@ -1257,8 +1366,7 @@ msgstr ""
 msgid ""
 "This will reset persisted MMU state to defaults including TTG map,\n"
 "\n"
-"EndlessSpool groups, Gate map (material and type) and current selector "
-"position\n"
+"EndlessSpool groups, Gate map (material and type) and current selector position\n"
 "\n"
 "Sure you want to continue?"
 msgstr ""
@@ -1298,10 +1406,10 @@ msgstr ""
 msgid "Tool: {tool}"
 msgstr ""
 
-msgid "Tools..."
+msgid "Tools "
 msgstr ""
 
-msgid "Tools: "
+msgid "Tools..."
 msgstr ""
 
 msgid "Total:"
@@ -1324,10 +1432,19 @@ msgstr ""
 msgid "Unknown security type"
 msgstr ""
 
+msgid "Unknown vendor"
+msgstr ""
+
 msgid "Unload"
 msgstr ""
 
 msgid "Unload Ext"
+msgstr ""
+
+msgid "Unload Left"
+msgstr ""
+
+msgid "Unload Right"
 msgstr ""
 
 msgid "Unloaded"
@@ -1360,10 +1477,25 @@ msgstr ""
 msgid "Updating"
 msgstr ""
 
+msgid "Used"
+msgstr ""
+
 msgid "Useful for un-responsive touchscreens"
 msgstr ""
 
 msgid "User"
+msgstr ""
+
+msgid "Value must be positive"
+msgstr ""
+
+msgid "Vendor"
+msgstr ""
+
+msgid "Waiting connection closure"
+msgstr ""
+
+msgid "Waiting for Moonraker connection to close"
 msgstr ""
 
 msgid "WebRTC is not supported by the backend trying Stream"
@@ -1376,6 +1508,9 @@ msgid "XY Move Speed (mm/s)"
 msgstr ""
 
 msgid "XY Speed (mm/s)"
+msgstr ""
+
+msgid "Yes"
 msgstr ""
 
 msgid "You are probably trying to connect to an incompatible"
@@ -1396,37 +1531,11 @@ msgstr ""
 msgid "Z offset:"
 msgstr ""
 
-msgid "commit"
-msgid_plural "commits"
-msgstr[0] ""
-msgstr[1] ""
-
-msgid "day"
-msgid_plural "days"
-msgstr[0] ""
-msgstr[1] ""
-
 msgid "g"
 msgstr ""
 
-msgid "hour"
-msgid_plural "hours"
-msgstr[0] ""
-msgstr[1] ""
-
 msgid "is up-to-date, re-run Happy-Hare/install.sh on the"
 msgstr ""
-
-msgid "macros that use 'rename_existing' are hidden"
-msgstr ""
-
-msgid "macros with a name starting with '_' are hidden"
-msgstr ""
-
-msgid "minute"
-msgid_plural "minutes"
-msgstr[0] ""
-msgstr[1] ""
 
 msgid "mm"
 msgstr ""
@@ -1449,11 +1558,6 @@ msgstr ""
 msgid "s"
 msgstr ""
 
-msgid "second"
-msgid_plural "seconds"
-msgstr[0] ""
-msgstr[1] ""
-
 msgid "user def"
 msgstr ""
 
@@ -1461,5 +1565,43 @@ msgid "version of Happy Hare on your printer. Ensure Happy Hare"
 msgstr ""
 
 #, python-brace-format
-msgid "{action}: {position}mm"
+msgid "{action}: {position}"
 msgstr ""
+
+#, python-brace-format
+msgid "{axis} axis not homed"
+msgstr ""
+
+#, python-brace-format
+msgid "{name} is reserved for a future Switch Burner workflow"
+msgstr ""
+
+msgid "Package will be updated"
+msgid_plural "Packages will be updated"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "commit"
+msgid_plural "commits"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "day"
+msgid_plural "days"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "hour"
+msgid_plural "hours"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "minute"
+msgid_plural "minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "second"
+msgid_plural "seconds"
+msgstr[0] ""
+msgstr[1] ""

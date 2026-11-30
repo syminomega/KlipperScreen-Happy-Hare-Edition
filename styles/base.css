@@ -33,7 +33,7 @@ window {
 }
 
 treeview.view{
-    padding-right: 0.25em;
+    padding: 1em .25em;
 }
 
 junction {
@@ -71,6 +71,7 @@ button {
     border-radius: 0;
     border: 0;
     -gtk-icon-shadow: none;
+    transition: padding 0s;
 }
 
 .active image,
@@ -150,15 +151,18 @@ combobox button {
 
 combobox arrow {
     min-width: 1em;
-    background-color: @bg;
 }
 
 combobox arrow:disabled {
 -gtk-icon-source: None;
 }
 
+combobox window.popup arrow {
+    background-color: transparent;
+}
+
 cellview {
-    padding: 0.5em 0.25em 0.5em 0;
+    padding: 0.2em 0.25em 0.2em 0.1em;
     font-size: 0.91em;
 }
 
@@ -290,13 +294,21 @@ trough {
     min-height: 2em;
 }
 
+.spoolman_low {
+    color: @warning;
+}
+
 .content {
     margin: 0 .1em;
 }
 
+.prompt {
+    padding: 0.25em 2.5em;
+}
+
 .dialog {
     border: .1em solid @text-inv;
-    padding: 2.5em;
+    padding: 0.25em 2.5em;
     background-color: @text-inv;
     margin: 1em;
 }
@@ -497,6 +509,11 @@ trough {
     font-weight: bold;
 }
 
+.printing-thumbnail {
+    margin-left: .5em;
+    margin-right: .5em;
+}
+
 .printing-progress-text {
     font-size: 1.25em;
     font-weight: bold;
@@ -667,6 +684,40 @@ keyboard_box {
     padding: 0 20em;
 }
 
+.spool_title {
+    padding: .5em;
+}
+
+.spool_icon {
+    padding-right: .5em;
+}
+
+.endstop {
+    padding: 0.5em;
+    border-radius: .5em;
+    margin: 0.5em 1em;
+}
+
+.endstop-open {
+    background-color: @echo;
+}
+
+.endstop-triggered {
+    background-color: @error;
+}
+
+.no-margin {
+    margin: 0;
+}
+
+.no-padding {
+    padding: 0;
+}
+
+.monospaced {
+    font-family: monospace;
+}
+
 /* vvv Happy Hare added vvv */
 
 .mmu_runout slider, .mmu_runout highlight, .mmu_runout fill {
@@ -677,9 +728,14 @@ keyboard_box {
     margin-top: 0;
 }
 
-.mmu_tool_image {
-    margin-top: 12px;
-    margin-bottom: 12px;
+.mmu_tool_badge {
+    font-size: 12px;
+    font-weight: bold;
+    padding: 0px 1px;
+}
+
+.mmu_tool_badge_warning {
+    color: @warning;
 }
 
 .mmu_entry_text {
@@ -713,7 +769,7 @@ keyboard_box {
 .mmu_tool_text {
     margin-top: 6px;
     margin-bottom: 6px;
-    font-size: 1.8em;
+    font-size: 1.4em;
 }
 
 .mmu_gate_text {
@@ -743,16 +799,27 @@ keyboard_box {
 .mmu_status {
     background: transparent;
     margin-left: 8px;
-    font-family: Free Mono;
-    font-size: 1em;
+    font-size: 12pt;
     border: 0;
     padding: 0;
 }
 
+/* Filament status line */
 .mmu_status_filament {
+    font-size: 12pt;
     margin-left: 8px;
-    margin-top: 8px;
-    margin-bottom: 8px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.mmu_unicode_mono {
+    font-family:
+        "JetBrains Mono NL",
+        "JetBrains Mono",
+        "DejaVu Sans Mono",
+        "FreeMono",
+        "Noto Sans Mono",
+        monospace;
 }
 
 .mmu_recover check {
@@ -776,15 +843,14 @@ keyboard_box {
     border-bottom-left-radius: .5em;
     border-top-right-radius: .5em;
     border-bottom-right-radius: .5em;
-    min-height: 2em;
-}
-
-.mmu_es_gate_selected {
-    background: @active;
+    min-height: 1.8em;
 }
 
 .mmu_es_gate_reset {
-    padding-top: 1em;
+    background: @active;
+}
+
+.mmu_es_gate_selected {
     background: @active;
 }
 
@@ -814,11 +880,49 @@ keyboard_box {
     padding-bottom: 6px;
 }
 
-.mmu_monospace_popup {
-    font-family: Free Mono;
-}
-
 .mmu_combobox box button {
     border: 0;
     padding: 0 1em;
+}
+
+.mmu-popup {
+    border-radius: 0.75em;
+}
+
+.mmu-popup-header {
+    background-color: rgba(255,255,255,0.10);
+}
+
+.mmu-popup-header label {
+    border-radius: 0.75em;
+    margin-top: 4px;
+    margin-bottom: 4px;
+    margin-left: 8px;
+    margin-right: 8px;
+
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.mmu-spool-detail-small {
+    font-size: 0.85em;
+}
+
+.mmu-spool-detail-normal {
+    font-size: 0.95em;
+}
+
+.mmu-spool-detail-important {
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.mmu-spool-detail-margin {
+    margin-bottom: 0.2em;
+    margin-left: 4px;
+}
+
+.mmu-spool-detail-header {
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
 }
