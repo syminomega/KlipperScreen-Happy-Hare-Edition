@@ -717,6 +717,7 @@ class Panel(ScreenPanel, MmuMixin):
                             "sensors",
                             "filament_remaining_color",
                             "filament_remaining",
+                            "filament_cut_fragment",
                         )
                     ):
                         self.update_filament_status()
@@ -1343,11 +1344,11 @@ class Panel(ScreenPanel, MmuMixin):
         gate_color = mmu["gate_color"]
         gate_status = mmu["gate_status"][gate] if gate >= 0 else GATE_UNKNOWN
 
-        # Old filament color in extruder if information is available
-        if mmu.get("filament_remaining"):
-            residual_filament_color = mmu.get("filament_remaining_color")
-        else:
-            residual_filament_color = ""
+        # Old filament in extruder: an unknown color is empty, drawn in the default grey.
+        # The fragment was reported as filament_remaining before Happy Hare v4.3
+        has_residual = bool(mmu.get("filament_cut_fragment", mmu.get("filament_remaining")))
+        unknown_color = NO_FILAMENT_COLOR.lstrip("#")
+        residual_filament_color = mmu.get("filament_remaining_color") or unknown_color
 
         unit = self.get_mmu_unit(gate)
         cs = None
@@ -1543,7 +1544,7 @@ class Panel(ScreenPanel, MmuMixin):
         def nozzle_segment():
             if pos >= FILAMENT_POS_LOADED:
                 return arrow + home + "Nz" + tip_override
-            if residual_filament_color:
+            if has_residual:
                 return residual_line + gate_mark + "Nz"
             return space + gate_mark + "Nz"
 
@@ -1634,7 +1635,7 @@ class Panel(ScreenPanel, MmuMixin):
 
         # Post process filament color
         if markup and gate >= 0:
-            if residual_filament_color:
+            if has_residual:
                 rgb_hex = MmuUtils.get_rgb_color(residual_filament_color)
                 if rgb_hex:
                     visual = self._add_color_markup(visual, rgb_hex, residual_line)
@@ -2754,8 +2755,8 @@ class MmuSpoolTray(Gtk.DrawingArea):
         lbl["menu_preload"].set_sensitive(
             (unloaded or can_crossload and not selected) and not bypass
         )
-        lbl["menu_load"].set_sensitive(unloaded)
-        lbl["menu_unload"].set_sensitive(loaded)
+        lbl["menu_load"].set_sensitive(unloaded and selected)
+        lbl["menu_unload"].set_sensitive(loaded and selected)
         lbl["menu_eject"].set_sensitive((unloaded or can_crossload and not selected) and not bypass)
 
     def _handle_gate_action(self, gate, action):
